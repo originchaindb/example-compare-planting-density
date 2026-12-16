@@ -1,0 +1,33 @@
+[
+  [
+    {
+      "id": "Basil",
+      "plants": 28,
+      "area": 4
+    },
+    {
+      "id": "Mint",
+      "plants": 36,
+      "area": 6
+    },
+    {
+      "id": "Sage",
+      "plants": 25,
+      "area": 5
+    }
+  ],
+  [
+    {
+      "id": "Basil",
+      "per_metre": 7
+    },
+    {
+      "id": "Mint",
+      "per_metre": 6
+    },
+    {
+      "id": "Sage",
+      "per_metre": 5
+    }
+  ]
+]
