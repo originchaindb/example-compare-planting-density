@@ -1,6 +1,6 @@
 # Compare planting density
 
-**Urban gardening** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3006) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#compare-planting-density)
+**Urban gardening** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3006)
 
 **Which bed is most crowded?** A garden club has three beds of different sizes. The bed with the most plants might still leave more space around each one.
 
